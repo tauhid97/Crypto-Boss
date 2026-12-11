@@ -568,3 +568,4 @@ id,published_at,coin,skill,order_type,entry,stop,target,risk_pct,reason,status,f
 202612102315-SUI,2026-12-10T23:15:01.550503+00:00,SUI,Band Bounce,buy_stop,0.574574,0.566964,0.582145,1.32,Stretched too far down (RSI 23) and starting to snap back,pending,,,,,,,,,
 202612110000-LTC,2026-12-11T00:00:00.822420+00:00,LTC,VWAP Pullback (Dip),dip_bounce,35.8854,35.5265,36.603199999999994,1.0,"Dipped to the day's average price (VWAP) and bounced - dip version: buy only after it dips, then bounces back up",pending,,,,,,,,,
 202612110015-LTC,2026-12-11T00:15:01.139853+00:00,LTC,Dip Catcher,buy_stop,36.1882,35.7993,36.966,1.07,Uptrend dipped to its average line and bounced (RSI 53),pending,,,,,,,,,
+202612110030-LTC,2026-12-11T00:30:01.432697+00:00,LTC,Dip Catcher (Dip),dip_bounce,36.1187,35.7575,36.84109999999999,1.0,"Uptrend dipped to its average line and bounced (RSI 56) - dip version: buy only after it dips, then bounces back up",pending,,,,,,,,,
