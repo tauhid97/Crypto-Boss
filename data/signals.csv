@@ -691,3 +691,4 @@ id,published_at,coin,skill,order_type,entry,stop,target,risk_pct,reason,status,f
 202612140415-LTC,2026-12-14T04:15:00.770238+00:00,LTC,VWAP Pullback,buy_stop,40.2993,39.8801,41.13770000000001,1.04,Dipped to the day's average price (VWAP) and bounced,stop,2026-12-14T04:30:00+00:00,40.2993,2026-12-14T05:30:00+00:00,39.8801,-1.574,-1.632,,,
 202612140515-XLM,2026-12-14T05:15:01.091210+00:00,XLM,Breakout Rocket,buy_stop,0.124,0.12276,0.12648,1.0,Loud green candle (2.5x volume) pushing on its 2-hour high,pending,,,,,,,,,
 202612140515-XLM,2026-12-14T05:15:01.091210+00:00,XLM,Breakout Rocket (Dip),dip_bounce,0.123562,0.122326,0.126034,1.0,"Loud green candle (2.5x volume) pushing on its 2-hour high - dip version: buy only after it dips, then bounces back up",pending,,,,,,,,,
+202612140600-SOL,2026-12-14T06:00:01.219571+00:00,SOL,VWAP Pullback,buy_stop,57.9979,57.4179,59.1579,1.0,Dipped to the day's average price (VWAP) and bounced,pending,,,,,,,,,
