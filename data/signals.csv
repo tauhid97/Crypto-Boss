@@ -716,3 +716,5 @@ id,published_at,coin,skill,order_type,entry,stop,target,risk_pct,reason,status,f
 202612151430-UNI,2026-12-15T14:30:00.963985+00:00,UNI,Dip Catcher,buy_stop,3.87938,3.8401,3.9579399999999993,1.01,Uptrend dipped to its average line and bounced (RSI 55),pending,,,,,,,,,
 202612151430-UNI,2026-12-15T14:30:00.963985+00:00,UNI,VWAP Pullback,buy_stop,3.87938,3.8401,3.9579399999999993,1.01,Dipped to the day's average price (VWAP) and bounced,pending,,,,,,,,,
 202612151445-HYPE,2026-12-15T14:45:01.346072+00:00,HYPE,VWAP Pullback,buy_stop,61.8518,61.1574,63.240599999999986,1.12,Dipped to the day's average price (VWAP) and bounced,pending,,,,,,,,,
+202612151530-HYPE,2026-12-15T15:30:00.963660+00:00,HYPE,Dip Catcher (Dip),dip_bounce,61.3845,60.5387,63.07610000000001,1.38,"Uptrend dipped to its average line and bounced (RSI 54) - dip version: buy only after it dips, then bounces back up",pending,,,,,,,,,
+202612151530-HYPE,2026-12-15T15:30:00.963660+00:00,HYPE,VWAP Pullback (Dip),dip_bounce,61.3845,60.5387,63.07610000000001,1.38,"Dipped to the day's average price (VWAP) and bounced - dip version: buy only after it dips, then bounces back up",pending,,,,,,,,,
