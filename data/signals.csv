@@ -1057,4 +1057,4 @@ id,published_at,coin,skill,order_type,entry,stop,target,risk_pct,reason,status,f
 202612251530-AAVE,2026-12-25T15:30:01.381516+00:00,AAVE,Band Bounce,buy_stop,94.7947,93.7222,97.1855,1.13,Stretched too far down (RSI 27) and starting to snap back,open,2026-12-25T16:15:00+00:00,94.7947,,,,,,,
 202612251830-AAVE,2026-12-25T18:30:00.972225+00:00,AAVE,MACD 200,buy_stop,94.8948,93.8918,96.39930000000001,1.06,MACD turned up from below zero while the coin is above its 200 line,pending,,,,,,,,,
 202612251830-AAVE,2026-12-25T18:30:00.972225+00:00,AAVE,MACD 200 (Dip),dip_bounce,94.6567,93.7101,96.07660000000001,1.0,"MACD turned up from below zero while the coin is above its 200 line - dip version: buy only after it dips, then bounces back up",pending,,,,,,,,,
-202612251830-XRP,2026-12-25T18:30:00.972225+00:00,XRP,MACD 200,buy_stop,0.815415,0.805685,0.83001,1.19,MACD turned up from below zero while the coin is above its 200 line,pending,,,,,,,,,
+202612251830-XRP,2026-12-25T18:30:00.972225+00:00,XRP,MACD 200,buy_stop,0.815415,0.805685,0.83001,1.19,MACD turned up from below zero while the coin is above its 200 line,open,2026-12-25T19:00:00+00:00,0.815415,,,,,,,
