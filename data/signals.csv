@@ -1104,3 +1104,4 @@ id,published_at,coin,skill,order_type,entry,stop,target,risk_pct,reason,status,f
 202612271200-ADA,2026-12-27T12:00:00.726836+00:00,ADA,VWAP Pullback,buy_stop,0.127748,0.126357,0.13053,1.09,Dipped to the day's average price (VWAP) and bounced,pending,,,,,,,,,
 202612271200-ADA,2026-12-27T12:00:00.726836+00:00,ADA,VWAP Pullback (Dip),dip_bounce,0.127271,0.125998,0.129817,1.0,"Dipped to the day's average price (VWAP) and bounced - dip version: buy only after it dips, then bounces back up",pending,,,,,,,,,
 202612271215-ONDO,2026-12-27T12:15:01.413752+00:00,ONDO,VWAP Pullback,buy_stop,0.155165,0.153353,0.158789,1.17,Dipped to the day's average price (VWAP) and bounced,pending,,,,,,,,,
+202612271245-SUI,2026-12-27T12:45:01.357585+00:00,SUI,Dip Catcher,buy_stop,0.575375,0.569621,0.5868829999999998,1.0,Uptrend dipped to its average line and bounced (RSI 53),pending,,,,,,,,,
