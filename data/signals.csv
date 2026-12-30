@@ -1187,3 +1187,5 @@ id,published_at,coin,skill,order_type,entry,stop,target,risk_pct,reason,status,f
 202612301830-ONDO,2026-12-30T18:30:01.475878+00:00,ONDO,Band Bounce,buy_stop,0.14023,0.137584,0.144622,1.89,Stretched too far down (RSI 28) and starting to snap back,pending,,,,,,,,,
 202612301830-ONDO,2026-12-30T18:30:01.475878+00:00,ONDO,Band Bounce (Dip),dip_bounce,0.139392,0.137584,0.144622,1.3,"Stretched too far down (RSI 28) and starting to snap back - dip version: buy only after it dips, then bounces back up",pending,,,,,,,,,
 202612301830-UNI,2026-12-30T18:30:01.475878+00:00,UNI,VWAP Pullback,buy_stop,4.73553,4.67244,4.8617099999999995,1.33,Dipped to the day's average price (VWAP) and bounced,pending,,,,,,,,,
+202612301845-UNI,2026-12-30T18:45:00.652601+00:00,UNI,Dip Catcher,buy_stop,4.75635,4.67244,4.924170000000001,1.76,Uptrend dipped to its average line and bounced (RSI 53),pending,,,,,,,,,
+202612301845-UNI,2026-12-30T18:45:00.652601+00:00,UNI,Dip Catcher (Dip),dip_bounce,4.73557,4.67244,4.86183,1.33,"Uptrend dipped to its average line and bounced (RSI 53) - dip version: buy only after it dips, then bounces back up",pending,,,,,,,,,
